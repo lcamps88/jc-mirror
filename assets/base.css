@@ -1,3 +1,18 @@
+@import "tailwindcss";
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
 :root {
   --alpha-button-background: 1;
   --alpha-button-border: 1;
@@ -80,6 +95,7 @@
   max-width: var(--page-width);
   margin: 0 auto;
   padding: 0 1.5rem;
+
 }
 
 body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
